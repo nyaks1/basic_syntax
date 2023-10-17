@@ -1,3 +1,7 @@
+## Table of Contents
+
+1. [Basic Syntax](#basic-syntax)
+
 ## Basic Syntax
 
 ### Exercise: Variables and Data Types
