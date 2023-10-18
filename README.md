@@ -6,11 +6,10 @@
 
 # Table of Contents
 
-1. [Basic Syntax](#basic-syntax)
-2. [Variables](#variables)
-3. [Data Types](#data-types)
-4. [Basic Operators](#basic-operators)
-5. [Indentation](#indentation)
+1. [Variables](#variables)
+2. [Data Types](#data-types)
+3. [Basic Operators](#basic-operators)
+4. [Indentation](#indentation)
 
 ## Variables
 
