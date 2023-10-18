@@ -64,23 +64,23 @@ time.sleep(2)
 # Arithmetic Operators
 
 # Addition: print the sum of x and y
-print(x + y)
+print(f"The sum of 'x' and 'y' is: {x + y}")
 time.sleep(1)
 
 # Subtraction: print the difference between x and y
-print(x - y)
+print(f"The difference between 'x' and 'y' is: {x - y}")
 time.sleep(1)
 
 # Multiplication: print the product of x and y
-print(x * y)
+print(f"The product of 'x' and 'y' is: {x * y}")
 time.sleep(1)
 
 # Division: print the answer when you divide x by y
-print(x / y)
+print(f"The division of 'x' by 'y' is: {x / y}")
 time.sleep(1)
 
 # Modulus (remainder of the division): print the remainder after dividing x by y
-print(x % y)
+print(f"The modulus of 'x' and 'y' is: {x % y}")
 time.sleep(2)
 print()
 
@@ -90,3 +90,4 @@ print()
 for number in range(6):
     print(number)  # This line is part of the for loop because it's indented.
     time.sleep(1)
+    
