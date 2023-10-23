@@ -86,5 +86,5 @@ print("The modulus of 'x' and 'y' is: ")
 # Complete the for loop below to print numbers 0 to 5    
 
 for number in range(6):
-    print()  # This line is part of the for loop because it's indented.
+print()  # This line is part of the for loop and it must be indented.
     
