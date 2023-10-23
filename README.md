@@ -226,9 +226,6 @@ print(x)
 ```
 
 
-
-
-
 ```python
                     #Multiplication(*)
 #Multiplies numbers together
