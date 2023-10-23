@@ -54,7 +54,7 @@ Solve for x if  z = 1, y = 2:
  print(name)
  ```
 
- You can start familarising yourself with python documentation to see what other in-built function are there.
+ You can start familiarising yourself with python documentation to see what other in-built function are there.
 
  https://docs.python.org/3/
 
