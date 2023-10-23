@@ -337,7 +337,6 @@ print(x > y) #Should return True.
 ```     
 
 
-
 ```python
                     #Less than(<)
 #Checks if the left operand is less than the right operand
@@ -395,7 +394,6 @@ print(f"{b} <= {a} is {result2}")
 
 name = 'Zakumi'
 ```
-
 
 
 ```python
@@ -493,12 +491,13 @@ x /= 35
 print(x)
  ```
 
+
 *4. Logical Operators*
 
 ```python
 #and logical operator
                         and
-#Comapres two operations and Returns True if both operands are True
+#Compares two operations and Returns True if both operands are True
 #Run the following two see what you get
 
 # Example 1: Logical AND with two True values
