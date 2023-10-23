@@ -18,6 +18,7 @@
 - Variables are named containers used for storing data in a program.
 - They provide a way to label and reference data in memory.
 - Variables can hold various types of data, including numbers(int), text(str), and more.
+- Variables behave according to the rules of the data type they contain.
 - The process of creating a variable is known as variable declaration.
 - Variables should have a unique name within their scope.
 - A variable's name typically follows specific naming conventions (e.g., no spaces, starts with a letter or underscore).
