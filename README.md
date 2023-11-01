@@ -583,12 +583,12 @@ else:
 Examples of loops:
 ```python
 for condition:
-    # This code is indented and part of the if block.
+    # This code is indented and part of the for loop.
     do_something()
 
     
 while condition:
-    # This code is part of the else block.
+    # This code is part of the while loop.
     do_something_else()
 ```
 
