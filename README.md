@@ -579,6 +579,19 @@ else:
     # This code is part of the else block.
     do_something_else()
 ```
+
+Examples of loops:
+```python
+for condition:
+    # This code is indented and part of the if block.
+    do_something()
+
+    
+while condition:
+    # This code is part of the else block.
+    do_something_else()
+```
+
 **Instructions:**
 
 1. Learn about the importance of indentation in Python.
