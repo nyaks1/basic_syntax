@@ -4,19 +4,13 @@
 
 # On the next line store the number '10' in the variable 'x'.
 
-
 # On the next line, store the number '20.5' in the variable 'y'.
-
 
 # On the next line, store the string 'Hello, World!' in the variable 'z'.
 
-
 # On the next line, store the boolean 'True' in the variable 'a'.
 
-
 # On the next line, store the boolean 'False' in the variable 'b'.
-
-
 
 # Use the print statement and the variable 'x' to display the message:
     # "10, is an integer variable."
