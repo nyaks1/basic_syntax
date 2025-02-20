@@ -42,23 +42,23 @@ print(f"{b}, is a boolean variable.")
 
 # Edit the code below to print:
     # "10 belongs to <class 'int'>: meaning it is an integer."
-print()
+print(int(10))
 
 # Edit the code below to print:
     # " 20.5 belongs to <class 'float'>: meaning it is a float."
-print()
+print(float(20.5))
 
 # Edit the code below to print:
     # " 'Hello, World!', belongs to <class 'str'>: meaning it is a string."
-print()
+print(str('Hello, World!'))
 
 # Edit the code below to print:
     # "'True', belongs to <class 'bool'>: meaning it is a boolean."
-print()
+print(bool(True))
 
 # Edit the code below to print:
     # "'False', belongs to <class 'bool'>: meaning it is a boolean.
-print()
+print(bool(False))
 
 
 # 3. Basic Operators: 
@@ -66,19 +66,19 @@ print()
 # Arithmetic Operators
 
 # Addition: print the sum of 'x' and 'y'.
-print("The sum of 'x' and 'y' is: ")
+print("The sum of 'x' and 'y' is: " f"{x + y}")
 
 # Subtraction: print the difference between 'x' and 'y'.
-print("The difference between 'x' and 'y' is: ")
+print("The difference between 'x' and 'y' is: " f"{x - y}")
 
 # Multiplication: print the product of 'x' and 'y'.
-print("The product of 'x' and 'y' is: ")
+print("The product of 'x' and 'y' is: " f"{x * y}")
 
 # Division: print the answer when you divide 'x' by 'y'.
-print("The division of 'x' by 'y' is:")
+print("The division of 'x' by 'y' is:" f"{x / y}")
 
 # Modulus (remainder of the division): print the remainder after dividing 'x' by 'y'.
-print("The modulus of 'x' and 'y' is: ")
+print("The modulus of 'x' and 'y' is: " f"{x % y}")
 
 
 # 4. Indentation: 
@@ -87,4 +87,5 @@ print("The modulus of 'x' and 'y' is: ")
 
 # for number in range(6):
 # print()  # This line is part of the for loop and it must be indented.
-    
+for number in range(6):
+    print(number)
